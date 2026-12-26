@@ -1,0 +1,653 @@
+[
+  {
+    "article_id": "article-001",
+    "name": "Гармония тишины",
+    "description": "Лесные мини-домики для двоих и большой терем; баня и чан.",
+    "address": "Нижегородская область, Кстовский округ, деревня Михальчиково, улица Ближняя, 70",
+    "object_type": "Эко-отель с отдельными лесными домами",
+    "tier": "Прямой аналог",
+    "latitude": "56.1251",
+    "longitude": "44.3417",
+    "geopoint_precision": "archive_coordinate_needs_check",
+    "belt": "main",
+    "distance": "28.9",
+    "site": "https://garmoniya-tishiny.ru/domiki",
+    "capacity_summary": "4 типа домов; вместимость от 2 до 7 гостей по типу",
+    "units": [
+      {
+        "name": "Лесные дома разных типов",
+        "type": "house",
+        "count": 4,
+        "min": 2,
+        "max": 7
+      }
+    ],
+    "amenities": [
+      "Индивидуальный сибирский чан",
+      "Баня на дровах"
+    ],
+    "prices": [
+      {
+        "text": "От 6 900 ₽/ночь (Нора); от 7 900 ₽/ночь (Дух Леса и Лесной теремок); от 9 900 ₽/ночь (Дали)",
+        "url": "https://garmoniya-tishiny.ru/domiki",
+        "status": "operator_page",
+        "basis": "Операторские стартовые цены по разным домам; дата заезда влияет на итог"
+      }
+    ],
+    "archive_candidate_id": "nn-archive-031",
+    "notes": "Архивная координата из прошлой выгрузки; адрес уточнён по сайту оператора.",
+    "unit_source": "operator",
+    "amenity_source": "operator"
+  },
+  {
+    "article_id": "article-002",
+    "name": "Эко-глэмпинг «Союз»",
+    "description": "Дизайнерские отдельные дома в сосновом лесу рядом с Горьковским водохранилищем; чан у домов.",
+    "address": "Нижегородская область, Городецкий район, деревня Терентьево",
+    "object_type": "Эко-глэмпинг с отдельными домами и чанами",
+    "tier": "Прямой аналог",
+    "latitude": "56.7511",
+    "longitude": "43.398",
+    "geopoint_precision": "archive_coordinate_needs_check",
+    "belt": "main",
+    "distance": "63.2",
+    "site": "https://eco-glamp.ru/",
+    "capacity_summary": "3 дома: два дома до 4 гостей и дом Будды до 10 гостей",
+    "units": [
+      {
+        "name": "Дом аборигена",
+        "type": "house",
+        "count": 1,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "name": "Дом хиппи",
+        "type": "house",
+        "count": 1,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "name": "Дом Будды",
+        "type": "barnhouse",
+        "count": 1,
+        "min": "",
+        "max": 10
+      }
+    ],
+    "amenities": [
+      "Сибирский чан у домов",
+      "Индивидуальная территория",
+      "Мангальная зона"
+    ],
+    "prices": [],
+    "archive_candidate_id": "nn-archive-050",
+    "notes": "Архивную координату следует проверить по карте оператора; официальный сайт подтверждает локацию в деревне Терентьево.",
+    "unit_source": "operator",
+    "amenity_source": "operator"
+  },
+  {
+    "article_id": "article-003",
+    "name": "Модульный дом с видом на Оку",
+    "description": "Модульный дом площадью 59 м² с двумя спальнями, кухней-гостиной и видом на Оку; берег указан примерно в 500 м.",
+    "address": "Нижний Новгород, проспект Гагарина, 97к7",
+    "object_type": "Отдельный модульный дом с видом на реку",
+    "tier": "Контекст",
+    "latitude": "",
+    "longitude": "",
+    "geopoint_precision": "unlocated",
+    "belt": "unresolved",
+    "distance": "",
+    "site": "",
+    "capacity_summary": "Вместимость не указана в источнике",
+    "units": [
+      {
+        "name": "Модульный дом 59 м²",
+        "type": "modular_house",
+        "count": 1,
+        "min": "",
+        "max": ""
+      }
+    ],
+    "amenities": [
+      "Вид на Оку",
+      "Электрический гриль",
+      "Система умный дом"
+    ],
+    "prices": [],
+    "archive_candidate_id": "",
+    "notes": "Страница размещения не является официальным сайтом оператора; геоточку и тариф уточнить.",
+    "reference_url": "https://aqua.gk-promservis.ru/shater-more-nizhniy-novgorod/",
+    "reference_publisher": "Secondary listing page"
+  },
+  {
+    "article_id": "article-004",
+    "name": "A-frame Бармино",
+    "description": "Три отдельных A-frame-дома у Волги; на территории баня-бочка, сибирские чаны и рыбалка.",
+    "address": "Нижегородская область, Лысковский округ, село Бармино, улица Набережная, 66",
+    "object_type": "Глэмпинг из отдельных A-frame-домов у Волги",
+    "tier": "Прямой аналог",
+    "latitude": "56.120382",
+    "longitude": "45.514824",
+    "geopoint_precision": "operator_pin",
+    "belt": "main",
+    "distance": "97.7",
+    "site": "https://aframe-barmino.ru/",
+    "capacity_summary": "3 дома; до 4 гостей в каждом",
+    "units": [
+      {
+        "name": "A-frame 42 м²",
+        "type": "A-frame",
+        "count": 3,
+        "min": 2,
+        "max": 4
+      }
+    ],
+    "amenities": [
+      "Сибирский чан",
+      "Баня-бочка",
+      "Волга примерно в 20 м",
+      "Пруд для рыбалки"
+    ],
+    "prices": [
+      {
+        "text": "От 10 000 ₽ за ночь вс–чт и от 12 000 ₽ за ночь пт–сб; цены указаны за 2 гостей, дополнительное место +1 000 ₽",
+        "url": "https://aframe-barmino.ru/domiki-afrejm-barmino/",
+        "status": "operator_page",
+        "basis": "Тариф за ночь, дата обновления на странице не обозначена"
+      }
+    ],
+    "archive_candidate_id": "",
+    "notes": "Координата опубликована оператором; чан оплачивается отдельно, тариф на странице чанов уточнять у менеджера.",
+    "coordinate_source_url": "https://aframe-barmino.ru/kontakty/",
+    "unit_source": "operator",
+    "amenity_source": "operator"
+  },
+  {
+    "article_id": "article-005",
+    "name": "Южный берег",
+    "description": "Семь шале у Оки примерно в 20 м от пляжа; у домов террасы, банный комплекс и прокат SUP.",
+    "address": "Нижний Новгород, Южный бульвар, 22В",
+    "object_type": "Глэмпинг с отдельными A-frame-домами у Оки",
+    "tier": "Прямой аналог",
+    "latitude": "56.2157",
+    "longitude": "43.8645",
+    "geopoint_precision": "secondary_source_pin",
+    "belt": "near",
+    "distance": "8.7",
+    "site": "https://yachtclubnn.ru/o-nas/",
+    "capacity_summary": "7 домов; до 6 гостей в доме по вторичному каталогу",
+    "units": [
+      {
+        "name": "A-frame-шале",
+        "type": "A-frame",
+        "count": 7,
+        "min": "",
+        "max": 6
+      }
+    ],
+    "amenities": [
+      "Пляж примерно в 20 м",
+      "Банный комплекс",
+      "Прокат SUP"
+    ],
+    "prices": [
+      {
+        "text": "11 000 ₽/ночь в будни; 19 000 ₽/ночь в пятницу и субботу",
+        "url": "https://tudano.pro/glemping/glemping-yuzhnyj-bereg/",
+        "status": "secondary_unverified",
+        "basis": "Цена из каталожной карточки; архивный список давал другой тариф 12 000/14 000 ₽, требуется сверка с оператором"
+      },
+      {
+        "text": "12 000 ₽/ночь пн–чт; 14 000 ₽/ночь пт–вс (архивная запись от 25.12.2026)",
+        "url": "",
+        "status": "archival_unverified",
+        "observed_at": "2026-12-25",
+        "basis": "Отдельное старое наблюдение из очереди StayScout; расходится с каталогом Tudano (11 000/19 000 ₽), не считать актуальным тарифом"
+      }
+    ],
+    "archive_candidate_id": "nn-archive-007",
+    "notes": "Отдельная площадка Марин-Юг на Южном бульваре; сайт яхт-клуба подтверждает локацию, размещение и цена подтверждены вторичным каталогом. Не смешивать с ботелем на Правдинской, 41.",
+    "coordinate_source_url": "https://tudano.pro/glemping/glemping-yuzhnyj-bereg/"
+  },
+  {
+    "article_id": "article-006",
+    "name": "VGlushi",
+    "description": "Три двухместных дома-вагончика у леса и реки Кудьмы; индивидуальные чаны включены в размещение.",
+    "address": "Нижегородская область, Кстовский округ, деревня Новая Деревня, улица Радужная, 17Б",
+    "object_type": "Глэмпинг с домами-вагончиками у реки",
+    "tier": "Прямой аналог",
+    "latitude": "",
+    "longitude": "",
+    "geopoint_precision": "unlocated",
+    "belt": "unresolved",
+    "distance": "",
+    "site": "https://t.me/vglushinn",
+    "capacity_summary": "3 дома по 2 гостя",
+    "units": [
+      {
+        "name": "Дом-вагончик",
+        "type": "tiny_house",
+        "count": 3,
+        "min": 2,
+        "max": 2
+      }
+    ],
+    "amenities": [
+      "Индивидуальные банные чаны",
+      "Река Кудьма поблизости",
+      "Мангальная площадка"
+    ],
+    "prices": [],
+    "archive_candidate_id": "",
+    "notes": "Сохранён официальный канал и адрес из статьи; координата и актуальный тариф не найдены."
+  },
+  {
+    "article_id": "article-007",
+    "name": "Хабарские дачи",
+    "description": "Два купольных дома; в каждом четыре спальных места, горячая купель и доступ к зеркальной бане.",
+    "address": "Нижегородская область, Богородский округ, деревня Хабарское, улица Набережная, 20",
+    "object_type": "Глэмпинг с купольными домами и баней",
+    "tier": "Прямой аналог",
+    "latitude": "",
+    "longitude": "",
+    "geopoint_precision": "unlocated",
+    "belt": "unresolved",
+    "distance": "",
+    "site": "",
+    "capacity_summary": "2 купольных дома по 4 спальных места",
+    "units": [
+      {
+        "name": "Купольный дом",
+        "type": "dome",
+        "count": 2,
+        "min": 4,
+        "max": 4
+      }
+    ],
+    "amenities": [
+      "Горячая купель",
+      "Зеркальная баня",
+      "Гриль-зоны"
+    ],
+    "prices": [],
+    "archive_candidate_id": "nn-archive-207",
+    "notes": "Адрес и тип размещения подтверждены статьёй и карточкой Яндекс Путешествий; операторский URL и точная геоточка пока не найдены."
+  },
+  {
+    "article_id": "article-008",
+    "name": "Гарри и Философский чан",
+    "description": "Тематические модульные дома с панорамными окнами, чанами и индивидуальными мангальными зонами.",
+    "address": "Нижегородская область, Кстовский округ, деревня Кувардино, улица Лесная, 28",
+    "object_type": "Глэмпинг с тематическими домами и чанами",
+    "tier": "Прямой аналог",
+    "latitude": "56.0618",
+    "longitude": "44.4939",
+    "geopoint_precision": "archive_coordinate_needs_check",
+    "belt": "main",
+    "distance": "40.7",
+    "site": "https://changarri.ru/",
+    "capacity_summary": "Несколько отдельных тематических домов; вместимость по домам уточнить",
+    "units": [
+      {
+        "name": "Тематические дома",
+        "type": "modular_house",
+        "count": "",
+        "min": "",
+        "max": ""
+      }
+    ],
+    "amenities": [
+      "Банный чан",
+      "Индивидуальная мангальная зона",
+      "Закрытая парковка"
+    ],
+    "prices": [
+      {
+        "text": "9 900 ₽ в будни; от 14 000 ₽ в пятницу–субботу (архивное наблюдение от 25.12.2026)",
+        "url": "https://piknikovich.ru/nn/glamping/harry-i-filosofskiy-chan/",
+        "status": "archival_unverified",
+        "basis": "Архивный тариф из предыдущего списка, сверить с оператором"
+      }
+    ],
+    "archive_candidate_id": "nn-archive-037",
+    "notes": "Адрес, формат и услуги есть на сайте оператора; координата и тариф взяты из архивной выгрузки и требуют проверки.",
+    "amenity_source": "operator"
+  },
+  {
+    "article_id": "article-009",
+    "name": "Дивеевские просторы",
+    "description": "Семь A-frame-домов, общая летняя кухня, мангальная зона, баня с чаном.",
+    "address": "Нижегородская область, село Дивеево, улица Лесная, 43Б",
+    "object_type": "Семейный глэмпинг с A-frame-домами и баней",
+    "tier": "Контекст",
+    "latitude": "",
+    "longitude": "",
+    "geopoint_precision": "unlocated",
+    "belt": "unresolved",
+    "distance": "",
+    "site": "https://glemping-diveevskie-prostory.clients.site/",
+    "capacity_summary": "7 домов по 4 гостя; до 28 гостей суммарно по каталогу",
+    "units": [
+      {
+        "name": "A-frame-дом",
+        "type": "A-frame",
+        "count": 7,
+        "min": 4,
+        "max": 4
+      }
+    ],
+    "amenities": [
+      "Баня",
+      "Подогреваемый чан",
+      "Летняя кухня"
+    ],
+    "prices": [
+      {
+        "text": "От 7 100 ₽ за ночь",
+        "url": "https://glamp-space.ru/object/diveevskie-prostory/",
+        "status": "secondary_unverified",
+        "basis": "Каталожный стартовый тариф; другая площадка указывает от 7 500 ₽"
+      },
+      {
+        "text": "От 7 500 ₽ за ночь",
+        "url": "https://101hotels.com/main/cities/diveevo/glemping_diveevskie_prostori.html",
+        "status": "secondary_unverified",
+        "basis": "Каталожный стартовый тариф; возможна зависимость от даты"
+      }
+    ],
+    "archive_candidate_id": "nn-archive-085",
+    "notes": "Внутренний региональный ориентир, удалённый от водных кластеров проекта; координата не публиковалась в доступной проверке.",
+    "unit_source": "operator"
+  },
+  {
+    "article_id": "article-010",
+    "name": "Гостевой домик в Кантаурово",
+    "description": "Отдельный дом-студия; пляж примерно в 400 м.",
+    "address": "Нижегородская область, городской округ Бор, село Кантаурово, улица Кооперативная, 35",
+    "object_type": "Отдельный гостевой дом у пляжа",
+    "tier": "Контекст",
+    "latitude": "",
+    "longitude": "",
+    "geopoint_precision": "unlocated",
+    "belt": "unresolved",
+    "distance": "",
+    "site": "",
+    "capacity_summary": "Вместимость в статье не указана",
+    "units": [
+      {
+        "name": "Дом-студия",
+        "type": "studio_house",
+        "count": 1,
+        "min": "",
+        "max": ""
+      }
+    ],
+    "amenities": [
+      "Пляж примерно в 400 м",
+      "Мини-кухня",
+      "Мангал"
+    ],
+    "prices": [],
+    "archive_candidate_id": "",
+    "notes": "Включён как контекст размещения у воды; источник не сообщает вместимость и тариф."
+  },
+  {
+    "article_id": "article-011",
+    "name": "A-frame в лесу Зеленого города",
+    "description": "A-frame с тремя двухместными спальнями, лесным видом и сезонно доступной горячей купелью.",
+    "address": "Нижегородская область, Кстовский округ, деревня Черемисское, СНТ Дачный, территория 23",
+    "object_type": "A-frame в лесной рекреационной зоне с купелью",
+    "tier": "Смежный формат",
+    "latitude": "",
+    "longitude": "",
+    "geopoint_precision": "unlocated",
+    "belt": "unresolved",
+    "distance": "",
+    "site": "",
+    "capacity_summary": "До 6 спальных мест",
+    "units": [
+      {
+        "name": "A-frame",
+        "type": "A-frame",
+        "count": 1,
+        "min": 6,
+        "max": 6
+      }
+    ],
+    "amenities": [
+      "Горячая купель",
+      "Мангал",
+      "Терраса"
+    ],
+    "prices": [],
+    "archive_candidate_id": "",
+    "notes": "Купель сезонно не используется при температуре ниже −15 °C по статье; точный адрес и геоточку уточнить."
+  },
+  {
+    "article_id": "article-012",
+    "name": "Нижегородский Шалаш",
+    "description": "Отдельный двухэтажный дом в городе с чаном; двуспальное место и раскладной диван.",
+    "address": "Нижний Новгород, улица Салганская, 9к1",
+    "object_type": "Городской отдельный дом с чаном",
+    "tier": "Контекст",
+    "latitude": "",
+    "longitude": "",
+    "geopoint_precision": "unlocated",
+    "belt": "unresolved",
+    "distance": "",
+    "site": "",
+    "capacity_summary": "2–4 гостя по карточке аренды",
+    "units": [
+      {
+        "name": "Дом-шалаш",
+        "type": "house",
+        "count": 1,
+        "min": 2,
+        "max": 4
+      }
+    ],
+    "amenities": [
+      "Сибирский чан",
+      "Костровая зона",
+      "Мангал"
+    ],
+    "prices": [
+      {
+        "text": "От 9 900 ₽/сутки; чан 5 500 ₽ (безлимитное использование по карточке аренды)",
+        "url": "https://nn.cian.ru/rent/suburban/335644479/",
+        "status": "secondary_unverified",
+        "basis": "Объявление аренды; актуальность и стоимость на даты проверить"
+      }
+    ],
+    "archive_candidate_id": "",
+    "notes": "Городской объект, включён как ориентир приватного отдыха с чаном."
+  },
+  {
+    "article_id": "article-013",
+    "name": "Дом-шалаш и баня-бочка",
+    "description": "Отдельный дом у Чкаловска рядом с пляжем и лодочной станцией; баня-бочка отдельно.",
+    "address": "Нижегородская область, город Чкаловск, улица Байдукова, 51",
+    "object_type": "Дом-шалаш с отдельной баней-бочкой",
+    "tier": "Смежный формат",
+    "latitude": "",
+    "longitude": "",
+    "geopoint_precision": "unlocated",
+    "belt": "unresolved",
+    "distance": "",
+    "site": "",
+    "capacity_summary": "В статье до 5 гостей; вторичное объявление указывает до 4",
+    "units": [
+      {
+        "name": "Дом-шалаш",
+        "type": "house",
+        "count": 1,
+        "min": "",
+        "max": 5
+      }
+    ],
+    "amenities": [
+      "Баня-бочка",
+      "Пляж и лодочная станция поблизости"
+    ],
+    "prices": [
+      {
+        "text": "7 000 ₽/ночь в будни; 9 000 ₽/ночь в выходные; баня 4 000 ₽, подготовка +1 000 ₽",
+        "url": "https://chkalovsk.olan.ru/day-house/119250163-60-0-m-etazhey-2-9000-rub-ul-baydukova",
+        "status": "secondary_unverified",
+        "basis": "Объявление аренды; другое описание указывает предел 5 гостей, объявление — до 4"
+      }
+    ],
+    "archive_candidate_id": "",
+    "notes": "Вместимость расходится между источниками; до звонка оператору не трактовать 4 и 5 как окончательное число."
+  },
+  {
+    "article_id": "article-014",
+    "name": "Бочкин дом",
+    "description": "База у Горьковского водохранилища: четыре домика-бочки, гостевой дом с панорамными окнами и отдельная баня-бочка.",
+    "address": "Нижегородская область, Городецкий округ, деревня Большой Суходол",
+    "object_type": "База отдыха с домами-бочками у Горьковского моря",
+    "tier": "Прямой аналог",
+    "latitude": "",
+    "longitude": "",
+    "geopoint_precision": "unlocated",
+    "belt": "unresolved",
+    "distance": "",
+    "site": "",
+    "capacity_summary": "4 домика-бочки до 4 гостей каждый; дополнительно гостевой дом с неуточнённой вместимостью",
+    "units": [
+      {
+        "name": "Домик-бочка",
+        "type": "barrel_house",
+        "count": 4,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "name": "Гостевой дом с панорамными окнами",
+        "type": "house",
+        "count": 1,
+        "min": "",
+        "max": ""
+      }
+    ],
+    "amenities": [
+      "Баня-бочка",
+      "Пляж ориентировочно в 100–200 м по разным каталогам",
+      "Прокат водного инвентаря"
+    ],
+    "prices": [],
+    "archive_candidate_id": "",
+    "possible_duplicate_of": "venue-050",
+    "notes": "Возможен дубль отдельного кандидата Bochekin Home в Большом Суходоле; не объединять до сверки адреса и оператора."
+  },
+  {
+    "article_id": "article-015",
+    "name": "Остров Приключений",
+    "description": "База на берегу Оки с 20 сафари-палатками по 30 м² и активной инфраструктурой.",
+    "address": "Нижегородская область, Богородский округ, деревня Сысоевка",
+    "object_type": "Глэмпинг и база отдыха с сафари-палатками у Оки",
+    "tier": "Смежный формат",
+    "latitude": "56.193964",
+    "longitude": "43.614135",
+    "geopoint_precision": "operator_pin",
+    "belt": "near",
+    "distance": "23.1",
+    "site": "https://ostrov-pr.ru/",
+    "capacity_summary": "20 сафари-палаток; вместимость одной палатки в проверенном источнике не указана",
+    "units": [
+      {
+        "name": "Сафари-палатка 30 м²",
+        "type": "safari_tent",
+        "count": 20,
+        "min": "",
+        "max": ""
+      }
+    ],
+    "amenities": [
+      "Берег Оки",
+      "Открытый бассейн",
+      "Активные развлечения"
+    ],
+    "prices": [],
+    "archive_candidate_id": "nn-archive-025",
+    "notes": "Координаты взяты со страницы контактов оператора; заменяют отличающуюся архивную координату.",
+    "coordinate_source_url": "https://ostrov-pr.ru/contacts/"
+  },
+  {
+    "article_id": "article-016",
+    "name": "Grill & Бани",
+    "description": "Загородный клуб в лесу с домиками, тент-хаусами, баней и банными чанами.",
+    "address": "Нижегородская область, Кстовский округ, деревня Студенец",
+    "object_type": "Загородный клуб с домами и банно-гриль инфраструктурой",
+    "tier": "Смежный формат",
+    "latitude": "",
+    "longitude": "",
+    "geopoint_precision": "unlocated",
+    "belt": "unresolved",
+    "distance": "",
+    "site": "https://grillbaniclub.ru/",
+    "capacity_summary": "Вместимость отдельных категорий не указана в проверенном источнике",
+    "units": [
+      {
+        "name": "Дома и тент-хаусы",
+        "type": "house_or_tent",
+        "count": "",
+        "min": "",
+        "max": ""
+      }
+    ],
+    "amenities": [
+      "Баня на дровах",
+      "Сибирский чан",
+      "Бассейн",
+      "Гриль-зоны"
+    ],
+    "prices": [
+      {
+        "text": "Тур выходного дня для компании от 14 000 ₽; оператор не уточняет на главной странице состав и число ночей",
+        "url": "https://grillbaniclub.ru/",
+        "status": "operator_page",
+        "basis": "Пакетный тариф, не сопоставлять с ценой за ночь"
+      }
+    ],
+    "archive_candidate_id": "",
+    "notes": "На официальном сайте используется название Grill & Бани и указано расположение в деревне Студенец.",
+    "unit_source": "operator",
+    "amenity_source": "operator"
+  },
+  {
+    "article_id": "article-017",
+    "name": "Ostrov suite",
+    "description": "Двухэтажный барнхаус у канала ГоГРЭСа; сауна включена, на пирсе чан и доступ к реке.",
+    "address": "Нижегородская область, Балахнинский округ, СНТ Энергия, 32",
+    "object_type": "Отдельный барнхаус с сауной и чаном у воды",
+    "tier": "Прямой аналог",
+    "latitude": "",
+    "longitude": "",
+    "geopoint_precision": "unlocated",
+    "belt": "unresolved",
+    "distance": "",
+    "site": "",
+    "capacity_summary": "Вместимость не опубликована в проверенном источнике",
+    "units": [
+      {
+        "name": "Двухэтажный барнхаус",
+        "type": "barnhouse",
+        "count": 1,
+        "min": "",
+        "max": ""
+      }
+    ],
+    "amenities": [
+      "Сауна",
+      "Чан на пирсе",
+      "Рыбалка",
+      "SUP"
+    ],
+    "prices": [],
+    "archive_candidate_id": "",
+    "notes": "Включён по статье; операторский сайт и координаты не найдены."
+  }
+]

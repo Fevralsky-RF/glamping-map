@@ -39,7 +39,7 @@
 
 ## Статусы качества
 
-Площадка: `new_candidate`, `sources_found`, `verified`, `disputed`, `inactive`, `duplicate_review`. Работа объекта: `operator_presence_found`, `unconfirmed`, `temporarily_closed`, `inactive`, `unknown`. Координаты: `operator_pin`, `site_entrance`, `site_area`, `archive_coordinate_needs_check`, `conflicting_coordinate`, `unlocated`.
+Площадка: `new_candidate`, `sources_found`, `verified`, `disputed`, `inactive`, `duplicate_review`. Работа объекта: `operator_presence_found`, `unconfirmed`, `temporarily_closed`, `inactive`, `unknown`. Координаты: `operator_pin`, `site_entrance`, `site_area`, `secondary_source_pin`, `archive_coordinate_needs_check`, `conflicting_coordinate`, `unlocated`.
 
 В цену нельзя писать одно лишь число без валюты и единицы. В `price_text` сохраняется операторская формулировка, а `evidence_status` принимает `operator_page`, `secondary_unverified`, `archival_unverified`, `not_found` или `conflict`. Архивную стоимость нельзя показывать как действующее предложение.
 
