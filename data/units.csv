@@ -1,0 +1,42 @@
+﻿unit_id,venue_id,unit_name,unit_type,unit_count,capacity_min,capacity_max,capacity_basis,source_id,verification_status,notes
+venue-015-gorky-unit-005-01,venue-015,Дома разных типов,cabin,30,,,"Tinyhouse, eco-barn, дом-баня, дома с чаном; оператор заявляет 30 домов",chat-gorky-005-type,archival_unverified,Операторский прайс; проверить тариф и дубли геоточкой
+venue-017-gorky-unit-006-01,venue-017,Дома,cabin,14,,,Дом 40 м²; 2 + до 4 доп. гостей; до 14 юнитов на площадке,chat-gorky-006-type,archival_unverified,Каталожный минимум; проверить оператора
+venue-037-gorky-unit-008-01,venue-037,Малый дом,house,,,5,Дом до 5 гостей; большой 160 м² до 15 гостей,chat-gorky-008-type,archival_unverified,Высокая по найденной сетке; разные размеры
+venue-037-gorky-unit-008-02,venue-037,Большой дом 160 м²,house,,,15,Дом до 5 гостей; большой 160 м² до 15 гостей,chat-gorky-008-type,archival_unverified,Высокая по найденной сетке; разные размеры
+venue-020-gorky-unit-009-01,venue-020,Малые домики,cabin,,,,Малые домики (категории уточнить),chat-gorky-009-type,archival_unverified,Конфликт цен; ручной запрос оператору
+venue-024-gorky-unit-010-01,venue-024,Палатки и домики,tent_or_cabin,,,,Разные варианты: палатки и домики,chat-gorky-010-type,archival_unverified,Не сравнивать минимум палатки с премиум домом
+venue-025-gorky-unit-011-01,venue-025,A-dome,dome,4,,,4 A-dome,chat-gorky-011-type,archival_unverified,Уверенность средняя; тариф динамический
+venue-022-gorky-unit-012-01,venue-022,Эко-дома,eco_house,,,,Эко-дома / глэмпинг,chat-gorky-012-type,archival_unverified,Сильный конфликт цен; сравнивать по одинаковым датам
+venue-033-gorky-unit-013-01,venue-033,Загородное размещение,accommodation,,,,Премиальный загородный объект; конфигурация уточняется,chat-gorky-013-type,archival_unverified,"Цена-кандидат, нет подтверждённой категории"
+venue-035-gorky-unit-014-01,venue-035,Загородное размещение,accommodation,,,,Парк-отель / загородное размещение,chat-gorky-014-type,archival_unverified,Каталожная цена
+venue-014-gorky-unit-002-01,venue-014,Дома,cabin,10,,,10 домов + 4 летних сафари-тента,chat-gorky-002-type,archival_unverified,Число размещений - заявление оператора; тариф зависит от дома
+venue-014-gorky-unit-002-02,venue-014,Летние сафари-тенты,safari_tent,4,,,10 домов + 4 летних сафари-тента,chat-gorky-002-type,archival_unverified,Число размещений - заявление оператора; тариф зависит от дома
+venue-048-gorky-unit-007-01,venue-048,Небольшой дом,tiny_house,1,2,2,"Дом около 15 м², 2 гостя",chat-gorky-007-type,archival_unverified,Низкий сегмент; старый реестр 4 500
+venue-049-gorky-unit-015-01,venue-049,Загородное размещение,accommodation,,,,Загородное размещение,chat-gorky-015-type,archival_unverified,Точка карты и конфигурация не подтверждены
+venue-050-gorky-unit-016-01,venue-050,Отдельный дом 80 м²,house,,,4,"Дом 80 м², 2 спальни, до 4 гостей",chat-gorky-016-type,archival_unverified,Частный арендодатель; проверить актуальность и уникальность
+venue-051-gorky-unit-017-01,venue-051,Геодезическая сфера 32 м²,geodesic_dome,,,4,"Геодезическая сфера 32 м², до 4 гостей",chat-gorky-017-type,archival_unverified,"Одна частная карточка, не подтверждённый бренд/комплекс"
+venue-052-gorky-unit-018-01,venue-052,"Дом 200 м², четыре спальни",house,,,11,"Дом 200 м², 4 спальни, до 11 гостей",chat-gorky-018-type,archival_unverified,Дата-зависимая частная аренда
+venue-053-gorky-unit-019-01,venue-053,"Дом 70 м², три спальни",house,,,8,"Дом 70 м², до 8 гостей, 3 спальни",chat-gorky-019-type,archival_unverified,Не маркировать как объект на берегу
+venue-054-gorky-unit-020-01,venue-054,Жилые корпуса спортивной базы,context_accommodation,9,,872,Спортивно-рекреационная база; не прямой аналог размещения,chat-gorky-020-type,archival_unverified,"Территориальный якорь, не включать в выборку тарифа без проживания"
+venue-002-verified-unit-01-01,venue-002,Улучшенный двухместный номер,room,,2,2,Улучшенный двухместный номер на 2 гостей,fact-venue-002-004,source_specific,Вместимость одного номера
+venue-007-verified-unit-01-01,venue-007,Дом «Звезда»,house,,,4,Тариф дома «Звезда» включает размещение 4 гостей,fact-venue-007-009,source_specific,Число гостей в базовом тарифе дома
+venue-006-verified-unit-01-01,venue-006,Дом «Волк»,house,,,4,До 4 гостей в доме «Волк» и до 4 гостей в доме «Медведь»,fact-venue-006-015,source_specific,Вместимость по карточкам домов
+venue-006-verified-unit-01-02,venue-006,Дом «Медведь»,house,,,4,До 4 гостей в доме «Волк» и до 4 гостей в доме «Медведь»,fact-venue-006-015,source_specific,Вместимость по карточкам домов
+venue-006-verified-unit-02-01,venue-006,Банный комплекс с юртой,service_not_accommodation,1,,10,До 10 человек в банном комплексе. Для компании большего размера действует доплата.,fact-venue-006-016,source_specific,Базовая вместимость относится к банному комплексу
+venue-008-verified-unit-01-01,venue-008,A-frame на берегу Волги,A-frame,,,4,До 4 гостей в A-frame на берегу Волги и до 8 гостей в доме «Русская баня»,fact-venue-008-023,source_specific,Вместимость указана отдельно по каждому формату
+venue-008-verified-unit-01-02,venue-008,Дом «Русская баня»,house,,,8,До 4 гостей в A-frame на берегу Волги и до 8 гостей в доме «Русская баня»,fact-venue-008-023,source_specific,Вместимость указана отдельно по каждому формату
+venue-010-verified-unit-01-01,venue-010,A-frame на берегу,A-frame,,,4,До 4 гостей в A-frame на берегу и до 2 гостей в зеркальном доме,fact-venue-010-030,source_specific,Вместимость указана по категориям размещения
+venue-010-verified-unit-01-02,venue-010,Зеркальный дом,mirror_house,,,2,До 4 гостей в A-frame на берегу и до 2 гостей в зеркальном доме,fact-venue-010-030,source_specific,Вместимость указана по категориям размещения
+venue-011-verified-unit-01-01,venue-011,Светлый A-frame,A-frame,,,4,До 4 гостей в светлом A-frame. За третьего и четвёртого гостя предусмотрена доплата.,fact-venue-011-037,source_specific,Вместимость конкретного дома
+venue-011-verified-unit-02-01,venue-011,Большой A-frame,A-frame,,,6,До 6 гостей в большом A-frame и в каждом из двух барнов,fact-venue-011-038,source_specific,Вместимость по типам в витрине оператора
+venue-011-verified-unit-02-02,venue-011,Барнхаус,barnhouse,2,,6,До 6 гостей в большом A-frame и в каждом из двух барнов,fact-venue-011-038,source_specific,Вместимость по типам в витрине оператора
+venue-005-verified-unit-01-01,venue-005,Дом на двоих,house,,,4,До 4 гостей в доме категории «Дом на двоих»,fact-venue-005-045,source_specific,Вместимость из карточки дома
+venue-005-verified-unit-02-01,venue-005,Дом MIDI,house,,,2,До 2 гостей в доме MIDI,fact-venue-005-046,source_specific,Вместимость из карточки дома
+venue-005-verified-unit-03-01,venue-005,Дом MAX,house,,,4,До 4 гостей в доме MAX,fact-venue-005-047,source_specific,Вместимость из карточки дома
+venue-014-verified-unit-01-01,venue-014,Дом Леса,house,,2,6,От 2 до 6 гостей в доме «Дом Леса»,fact-venue-014-053,source_specific,Вместимость конкретного дома
+venue-014-verified-unit-02-01,venue-014,Дом охотника,house,,,15,До 15 гостей в доме «Дом охотника»,fact-venue-014-054,source_specific,Вместимость конкретного дома из каталога оператора
+venue-012-verified-unit-01-01,venue-012,A-frame 79 м²,A-frame,,,6,До 6 гостей в A-frame площадью 79 м² и до 8 гостей в A-frame площадью 89 м²,fact-venue-012-060,source_specific,Вместимость отдельных категорий на странице оператора
+venue-012-verified-unit-01-02,venue-012,A-frame 89 м²,A-frame,,,8,До 6 гостей в A-frame площадью 79 м² и до 8 гостей в A-frame площадью 89 м²,fact-venue-012-060,source_specific,Вместимость отдельных категорий на странице оператора
+venue-012-verified-unit-02-01,venue-012,Большой барнхаус 130 м²,barnhouse,,,10,До 10 гостей в большом барнхаусе площадью 130 м²,fact-venue-012-061,source_specific,Вместимость конкретного дома
+venue-041-verified-unit-01-01,venue-041,Домик глэмпинга,house,,,3,До 3 гостей в домике глэмпинга,fact-venue-041-066,source_specific,Вместимость по странице глэмпинга яхт-клуба
+venue-054-verified-unit-01-01,venue-054,Жилые корпуса спортивной базы,context_accommodation,9,,872,Оператор описывает 9 жилых корпусов общей вместимостью 872 места,fact-venue-054-073,source_specific,Вместимость всего спортивного комплекса; нельзя сравнивать с вместимостью одного малого дома.

@@ -1,4 +1,4 @@
-venue_name,fact_type,fact_value,source_url,source_kind,observed_at,confidence,notes
+﻿venue_name,fact_type,fact_value,source_url,source_kind,observed_at,confidence,notes
 Тихая гавань • экопарк и ботель,existence,Яхт-клуб «Тихая гавань» указывает ботель среди услуг комплекса,https://yachtclubnn.ru/o-nas/,operator,2026-12-26,verified,Официальная страница комплекса
 Тихая гавань • экопарк и ботель,type,Ботель на воде,https://yachtclubnn.ru/o-nas/,operator,2026-12-26,verified,Тип размещения указан оператором
 Тихая гавань • экопарк и ботель,address,"Нижний Новгород, Правдинская улица, 41",https://travel.yandex.ru/hotels/nizhny-novgorod/botel-tikhaia-gavan/,catalog,2026-12-26,secondary,Карточка относится к ботелю. На странице контактов яхт-клуба приведены две локации.
@@ -69,3 +69,7 @@ Varilka,price,От 15 000 ₽ за размещение в A-frame площад�
 Фрегат • Гребной канал,price,2 500 ₽ за час бани с понедельника по четверг и 3 200 ₽ за час с пятницы по воскресенье. Минимальный заказ 3 часа.,https://fregat-marine.ru/fun/banya-na-drovakh/,operator,2026-12-26,verified,Почасовой тариф бани на дровах для компании до 5 человек
 Фрегат • Гребной канал,price,5 000 ₽ за 3 часа банного чана на компанию до 6 человек,https://fregat-marine.ru/fun/chan/,operator,2026-12-26,verified,Тариф услуги по отдельной карточке чана
 Фрегат • Гребной канал,price,1 500 ₽ за сутки за размещение с питомцем,https://glamping.fregat-marine.ru/,operator,2026-12-26,verified,Доплата к проживанию
+Море Спорта,existence,Спортивно-рекреационная база с размещением и развитой спортивной инфраструктурой,https://moresporta.com/o-baze/o-kompanii,operator,2026-12-26,verified,"Включать как контекстный ориентир, не как прямой глэмпинг-аналог."
+Море Спорта,address,"Нижегородская область, Городецкий район, деревня Большой Суходол, территория Большой Суходол 1, дом 101",https://moresporta.com/o-baze/kontakty,operator,2026-12-26,verified,Адрес со страницы оператора.
+Море Спорта,capacity,Оператор описывает 9 жилых корпусов общей вместимостью 872 места,https://moresporta.com/o-baze/o-kompanii,operator,2026-12-26,verified,Вместимость всего спортивного комплекса; нельзя сравнивать с вместимостью одного малого дома.
+Море Спорта,type,"Спортивно-рекреационная база с номерным фондом, не малый глэмпинг",https://moresporta.com/o-baze/o-kompanii,operator,2026-12-26,verified,Статус «контекстный ориентир».

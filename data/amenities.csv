@@ -1,0 +1,60 @@
+﻿amenity_id,venue_id,amenity_type,amenity_name,source_id,verification_status,notes
+venue-001-amenity-01,venue-001,размещение на воде,размещение на воде,venue-001-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-002-amenity-01,venue-002,баня,баня,venue-002-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-002-amenity-02,venue-002,ботель,ботель,venue-002-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-006-amenity-01,venue-006,чан,чан,venue-006-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-006-amenity-02,venue-006,баня,баня,venue-006-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-008-amenity-01,venue-008,чан,чан,venue-008-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-008-amenity-02,venue-008,баня,баня,venue-008-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-009-amenity-01,venue-009,чан,чан,venue-009-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-009-amenity-02,venue-009,баня,баня,venue-009-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-010-amenity-01,venue-010,чан,чан,venue-010-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-010-amenity-02,venue-010,сауна,сауна,venue-010-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-011-amenity-01,venue-011,чан,чан,venue-011-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-012-amenity-01,venue-012,у воды,у воды,venue-012-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-014-amenity-01,venue-014,чан,чан,venue-014-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-014-amenity-02,venue-014,у воды,у воды,venue-014-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-018-amenity-01,venue-018,у воды,у воды,venue-018-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-019-amenity-01,venue-019,у воды,у воды,venue-019-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-021-amenity-01,venue-021,у воды,у воды,venue-021-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-022-amenity-01,venue-022,у воды,у воды,venue-022-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-024-amenity-01,venue-024,у воды,у воды,venue-024-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-025-amenity-01,venue-025,у воды,у воды,venue-025-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-029-amenity-01,venue-029,баня,баня,venue-029-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-040-amenity-01,venue-040,баня,баня,venue-040-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-041-amenity-01,venue-041,баня,баня,venue-041-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-042-amenity-01,venue-042,баня,баня,venue-042-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-043-amenity-01,venue-043,баня,баня,venue-043-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-044-amenity-01,venue-044,баня,баня,venue-044-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-045-amenity-01,venue-045,баня,баня,venue-045-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-046-amenity-01,venue-046,баня,баня,venue-046-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-047-amenity-01,venue-047,баня,баня,venue-047-archive,archival_unverified,Из предварительной карточки; сверить по источнику оператора.
+venue-012-gorky-amenity-001,venue-012,archival_features,Вода: Береговой кластер; расстояние по каждому дому не опубликовано; баня/чан: Баня + чан,chat-gorky-001-amenity,archival_unverified,Высокая по типам и тарифам из каталога; уточнить даты
+venue-014-gorky-amenity-002,venue-014,archival_features,Вода: Не считать все юниты первой линией без схемы площадки; баня/чан: Частные чаны; часть домов с баней,chat-gorky-002-amenity,archival_unverified,Число размещений - заявление оператора; тариф зависит от дома
+venue-011-gorky-amenity-003,venue-011,archival_features,Вода: Около 95 м до воды по каталогу; баня/чан: Чан отдельно,chat-gorky-003-amenity,archival_unverified,Прайсы расходятся; дата и категория обязательны
+venue-010-gorky-amenity-004,venue-010,archival_features,"Вода: Оператор заявляет первую линию водохранилища; баня/чан: Сауна, чаны",chat-gorky-004-amenity,archival_unverified,Категория/дата не унифицированы
+venue-015-gorky-amenity-005,venue-015,archival_features,Вода: На берегу Горьковского моря в макрокластере; метры до воды не подтверждены; баня/чан: Баня и приватные чаны в отдельных категориях,chat-gorky-005-amenity,archival_unverified,Операторский прайс; проверить тариф и дубли геоточкой
+venue-017-gorky-amenity-006,venue-017,archival_features,Вода: Кластер у водохранилища; точное расстояние домиков не опубликовано; баня/чан: Приватные чаны,chat-gorky-006-amenity,archival_unverified,Каталожный минимум; проверить оператора
+venue-037-gorky-amenity-008,venue-037,archival_features,Вода: Кластер у моря; точный береговой доступ проверить; баня/чан: В большом доме собственная сауна,chat-gorky-008-amenity,archival_unverified,Высокая по найденной сетке; разные размеры
+venue-020-gorky-amenity-009,venue-020,archival_features,Вода: Около моря; расстояние требует сверки; баня/чан: Чан/баня по карточке уточнить,chat-gorky-009-amenity,archival_unverified,Конфликт цен; ручной запрос оператору
+venue-024-gorky-amenity-010,venue-024,archival_features,Вода: Береговой кластер; конкретное размещение и доступ сверить; баня/чан: В карточках есть банные опции; не для каждого юнита,chat-gorky-010-amenity,archival_unverified,Не сравнивать минимум палатки с премиум домом
+venue-025-gorky-amenity-011,venue-025,archival_features,Вода: Лесной отдых рядом с водоёмом; не подтверждена первая линия; баня/чан: Приватный чан,chat-gorky-011-amenity,archival_unverified,Уверенность средняя; тариф динамический
+venue-022-gorky-amenity-012,venue-022,archival_features,Вода: Кластер на берегу; конкретный юнит проверить; баня/чан: Банные опции уточнить,chat-gorky-012-amenity,archival_unverified,Сильный конфликт цен; сравнивать по одинаковым датам
+venue-033-gorky-amenity-013,venue-033,archival_features,Вода: У Горьковского моря по географии; доступ к воде не подтверждён; баня/чан: Уточнить,chat-gorky-013-amenity,archival_unverified,"Цена-кандидат, нет подтверждённой категории"
+venue-035-gorky-amenity-014,venue-035,archival_features,Вода: Не подтверждена первая линия; баня/чан: Сверить состав услуг,chat-gorky-014-amenity,archival_unverified,Каталожная цена
+venue-048-gorky-amenity-007,venue-048,archival_features,Вода: Около 200–250 м до берега по справочникам; баня/чан: Чан за доплату (агрегатор),chat-gorky-007-amenity,archival_unverified,Низкий сегмент; старый реестр 4 500
+venue-049-gorky-amenity-015,venue-049,archival_features,"Вода: Название и география предполагают берег, но точку/метры подтвердить; баня/чан: Сверить",chat-gorky-015-amenity,archival_unverified,Точка карты и конфигурация не подтверждены
+venue-050-gorky-amenity-016,venue-050,archival_features,Вода: Около 200 м до пляжа по карточке; баня/чан: Чан в соседнем отдельно выставленном dome-listing; связь не установлена,chat-gorky-016-amenity,archival_unverified,Частный арендодатель; проверить актуальность и уникальность
+venue-051-gorky-amenity-017,venue-051,archival_features,Вода: Карточка описывает размещение у берега; фактическое расстояние проверить; баня/чан: Чан указан в объявлении,chat-gorky-017-amenity,archival_unverified,"Одна частная карточка, не подтверждённый бренд/комплекс"
+venue-052-gorky-amenity-018,venue-052,archival_features,Вода: Вид на воду / рядом с берегом; не первая линия по подтверждённым метрам; баня/чан: Проверить,chat-gorky-018-amenity,archival_unverified,Дата-зависимая частная аренда
+venue-053-gorky-amenity-019,venue-053,archival_features,Вода: 50 м до спортбазы; до воды около 300 м по карточке; баня/чан: Проверить,chat-gorky-019-amenity,archival_unverified,Не маркировать как объект на берегу
+venue-054-gorky-amenity-020,venue-054,archival_features,Вода: Береговой ориентир района; баня/чан: Спортивная инфраструктура,chat-gorky-020-amenity,archival_unverified,"Территориальный якорь, не включать в выборку тарифа без проживания"
+venue-007-verified-amenity-010,venue-007,operator_described,В тариф дома «Звезда» включены джакузи под открытым небом и баня. Также указаны уличный кинотеатр и купель с холодной водой.,fact-venue-007-010,operator_verified,Описание дома в каталоге оператора
+venue-006-verified-amenity-017,venue-006,operator_described,Банный комплекс включает баню на воде и юрту с кухней. При комплексе есть чан.,fact-venue-006-017,operator_verified,Официальное описание банного комплекса
+venue-008-verified-amenity-024,venue-008,operator_described,У A-frame с панорамным видом на реку есть купель фурако и дровяной камин,fact-venue-008-024,operator_verified,Карточка конкретного дома
+venue-010-verified-amenity-031,venue-010,operator_described,Оператор предлагает в аренду банные чаны и сауны,fact-venue-010-031,operator_verified,Описание услуг оператора
+venue-011-verified-amenity-039,venue-011,operator_described,У светлого A-frame есть мангальная зона и чан для купания,fact-venue-011-039,operator_verified,Карточка конкретного дома
+venue-005-verified-amenity-048,venue-005,operator_described,На территории есть банный чан и костровая зона,fact-venue-005-048,operator_verified,Раздел развлечений
+venue-014-verified-amenity-055,venue-014,operator_described,Банный чан без ограничения по времени и запас дров на приватной территории «Дома Леса»,fact-venue-014-055,operator_verified,Описание конкретного дома
+venue-012-verified-amenity-062,venue-012,operator_described,В базовую стоимость включены индивидуальный банный чан и зона барбекю. Оператор указывает доступ к бассейну.,fact-venue-012-062,operator_verified,Условия базового тарифа в FAQ оператора
+venue-041-verified-amenity-067,venue-041,operator_described,У домиков есть собственная терраса и гриль-зона с мангалом. На территории доступны баня на дровах и горячий чан.,fact-venue-041-067,operator_verified,Сайт глэмпинга выделяет баню и чан как отдельные услуги
