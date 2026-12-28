@@ -136,3 +136,24 @@ venue-082-banya,venue-082,баня,Баня,operator-082,operator_source_found,�
 venue-082-hot-tub,venue-082,купель,Горячая купель,operator-082,operator_source_found,Операторский сайт.
 venue-082-oka,venue-082,вид на воду,Панорамный вид на Оку,operator-082,operator_source_found,Вид со высокого откоса; не заявлять прямой выход к воде.
 venue-083-bath-candidate,venue-083,баня,Бани по карточке 2ГИС,2gis-083,secondary_unverified,Функция не подтверждена оператором.
+venue-085-bath,venue-085,баня,Баня,operator-085,operator_source_found,Операторский сайт.
+venue-085-water,venue-085,доступ к воде,Волга и собственный причал,operator-085,operator_source_found,На сайте заявлены берег Волги и причал.
+venue-086-water,venue-086,река / пляж,Берег Ветлуги и пляж,operator-086,operator_source_found,Оператор описывает локацию на высоком берегу реки.
+venue-086-bath,venue-086,баня,Русская баня на дровах,operator-086,operator_source_found,Официальный сайт.
+venue-086-boats,venue-086,прокат,Аренда лодок,operator-086,operator_source_found,Официальный сайт.
+venue-087-water,venue-087,река,Берег реки Ветлуга,operator-087,operator_source_found,Страница оператора описывает берег реки.
+venue-087-bath,venue-087,баня,Баня,operator-087,operator_source_found,Официальный сайт.
+venue-088-water,venue-088,река,Берег реки Юг,operator-088,operator_source_found,Официальный сайт оператора.
+venue-088-bath,venue-088,баня,Банный комплекс,operator-088,operator_source_found,Официальный сайт оператора.
+venue-088-chan,venue-088,чан,Горячий чан,operator-088,operator_source_found,Официальный сайт оператора.
+venue-089-water,venue-089,водоём / пляж,Побережье Горьковского водохранилища и песчаный пляж,operator-089,operator_source_found,Официальный сайт.
+venue-090-water,venue-090,река / причал,Волга и причал,catalog-090,secondary_unverified,"Информация из каталога, не подтверждена оператором."
+venue-027-water,venue-027,река,Река Юг,operator-027,operator_source_found,Официальный сайт оператора.
+venue-027-bath,venue-027,банный комплекс,Банное пространство,operator-027,operator_source_found,Официальный сайт оператора.
+venue-027-japanese-bath,venue-027,баня,Японская баня,operator-027,operator_source_found,Официальный сайт оператора.
+venue-091-chan,venue-091,чан,Индивидуальный банный чан у каждого дома,operator-091,operator_source_found,Операторский сайт.
+venue-093-water,venue-093,озеро,Ворсменское озеро и Тосканка,operator-093,operator_source_found,Официальный сайт оператора.
+venue-094-water,venue-094,река,Река Керженец,operator-094,operator_source_found,Официальная страница кемпинга.
+venue-094-camp,venue-094,кемпинг,Оборудованная палаточная территория,operator-094,operator_source_found,Палатки размещаются на оборудованной территории.
+venue-095-water,venue-095,озёра,Семь озёр,operator-095,operator_source_found,Операторская страница.
+venue-096-water,venue-096,река,"Волга, первая линия",catalog-096,secondary_unverified,Данные карточки карты/каталога.
