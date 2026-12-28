@@ -196,3 +196,15 @@ venue-114-amenity-baths,venue-114,planned_project_feature,Шесть проек�
 venue-115-amenity-banya,venue-115,operator_described,Баня в доме на 6–8 человек,venue-115-operator-2026-12-28,operator_source_found,Дополнительная услуга.
 venue-115-amenity-chan,venue-115,operator_described,Сибирский чан на 4–6 человек,venue-115-operator-2026-12-28,operator_source_found,Дополнительная услуга.
 venue-117-teremok-chan,venue-117,hot_tub,Банный чан • только карточка дома 184 «Теремок»,venue-117-sutochno-184,secondary_source_found,Не распространять на другие дома кластера без проверки.
+venue-118-bath,venue-118,bath,Баня/сауна,venue-118-sutochno,secondary_source_found,
+venue-119-chan,venue-119,hot_tub,Банный чан,venue-119-yandex,secondary_source_found,
+venue-119-bath,venue-119,bath,Баня,venue-119-yandex,secondary_source_found,
+venue-120-bath,venue-120,bath,Русская баня,venue-120-yandex,secondary_source_found,
+venue-120-chan,venue-120,hot_tub,Банный чан,venue-120-yandex,secondary_source_found,
+venue-122-bath,venue-122,bath,Баня и сауна,venue-122-ostrovok,secondary_source_found,
+venue-123-pool,venue-123,pool,Бассейн,venue-123-otello,secondary_source_found,
+venue-123-bath,venue-123,bath,Баня,venue-123-otello,secondary_source_found,
+venue-123-billiards,venue-123,billiards,Русский бильярд,venue-123-cian,secondary_source_found,
+venue-124-bath,venue-124,bath,Баня,venue-124-ostrovok,secondary_source_found,
+venue-124-pool,venue-124,pool,Бассейн,venue-124-ostrovok,secondary_source_found,
+venue-126-bath,venue-126,bath,Баня в доме,venue-126-cian-111a,secondary_source_found,Заявлено в объявлении.

@@ -98,3 +98,12 @@ venue-077-hotel-rooms,venue-077,Номерной фонд отеля,hotel_room,
 venue-117-teremok-184,venue-117,«Теремок» • дом 184,private_house,1,,8,Карточка бронирования Суточно.ру,venue-117-sutochno-184,secondary_source_found,"Частный дом 68 м²; банный чан заявлен в карточке. Цена 12 000 ₽/сутки в открытом срезе, динамическая."
 venue-117-library-187,venue-117,«Библиотека» • дом 187,private_house,1,,8,Карточка бронирования Суточно.ру,venue-117-sutochno-187,secondary_source_found,Частный дом 70 м²; в открытой карточке банный чан не подтверждён.
 venue-117-house-182,venue-117,Дом • адрес 182,private_house,1,,10,"Текст объявления ЦИАН, индексируемый поиском",venue-117-cian-182,secondary_source_found,Имя «Холм НН» и вместимость требуют повторной сверки по доступной карточке/у хозяина.
+venue-118-main,venue-118,Дом целиком,private_house,1,,6,Каталожное объявление,venue-118-sutochno,secondary_source_found,"120 м², 2 спальни; баня/сауна."
+venue-119-main,venue-119,Дом «Мамины сады»,private_house,1,,4,Каталожное объявление,venue-119-yandex,secondary_source_found,54 м²; чан/баня указаны в карточке.
+venue-120-rooms,venue-120,Гостиничные номера,room,1,,,Каталожное объявление,venue-120-yandex,secondary_source_found,Общий фонд неизвестен.
+venue-121-main,venue-121,Дом с ночёвкой,private_house,1,,25,Каталожное объявление,venue-121-otello,secondary_source_found,Otello пишет 17 спальных мест; проверить у оператора.
+venue-122-main,venue-122,Частный дом,private_house,1,,,Каталожное объявление,venue-122-ostrovok,secondary_source_found,Вместимость не указана.
+venue-123-main,venue-123,Коттедж целиком,cottage,1,,16,Каталожное объявление,venue-123-cian,secondary_source_found,400 м²; 5 спален.
+venue-124-main,venue-124,Дом с баней и бассейном,private_house,1,,,Каталожное объявление,venue-124-ostrovok,secondary_source_found,Яндекс указывает 65 м².
+venue-125-main,venue-125,Домик с баней,private_house,1,,,Каталожное объявление,venue-125-ostrovok,secondary_source_found,Вместимость и услуга бани в деталях не раскрыты.
+venue-126-main,venue-126,Дом с баней,private_house,1,,8,ЦИАН: до 8 гостей,venue-126-cian-111a,secondary_source_found,Около 70 м²; точный пин и условия бани уточнить.
