@@ -208,6 +208,6 @@ venue-123-billiards,venue-123,billiards,Русский бильярд,venue-123-
 venue-124-bath,venue-124,bath,Баня,venue-124-ostrovok,secondary_source_found,
 venue-124-pool,venue-124,pool,Бассейн,venue-124-ostrovok,secondary_source_found,
 venue-126-bath,venue-126,bath,Баня в доме,venue-126-cian-111a,secondary_source_found,Заявлено в объявлении.
-venue-127-sauna,venue-127,sauna,Финская сауна «Сакура» до 6 человек,venue-127-sakura,operator_source_found,Парная и аквазона включены в аренду сауны.
-venue-127-pool,venue-127,pool,"Бассейн 3,5 × 2,5 м",venue-127-sakura,operator_source_found,По странице сауны «Сакура».
-venue-128-bath,venue-128,bath,Русская баня на дровах,venue-128-sauna-nn,secondary_source_found,Отдельная почасовая плата по каталожной карточке.
+venue-127-bath,venue-127,bath,Русская баня на дровах; парная до 10 человек,venue-127-berloga,operator_verified,Отдельный деревянный двухэтажный дом 140 м²; баня входит в объект.
+venue-127-hot-tub,venue-127,hot_tub,"Банный чан на территории, от 4 500 ₽; растопка 3 часа",venue-127-berloga,operator_verified,Дополнительная услуга на странице коттеджа.
+venue-127-pool,venue-127,pool,"Бассейн 4,5 × 3 м и отдельное джакузи на 6 человек",venue-127-berloga,operator_verified,Указаны оператором в составе аквазоны.
