@@ -73,3 +73,16 @@ venue-104-house-malin,venue-104,Дом «Малиновая Гряда»,cabin,,
 venue-104-house-big,venue-104,Дом «Большой»,cabin,,8,8,До 8 гостей на странице оператора,venue-104-op-09,operator_source_found,
 venue-104-house-small,venue-104,Дом «Малый»,cabin,,4,4,До 4 гостей на странице оператора,venue-104-op-09,operator_source_found,
 venue-104-house-bali,venue-104,Дом «Бали»,cabin,,6,6,До 6 гостей на странице оператора,venue-104-op-09,operator_source_found,
+venue-105-stock,venue-105,Номерной фонд разных категорий,mixed_accommodation,55,,,55 номерных единиц по операторскому сайту,venue-105-op-02,operator_source_found,"Оператор указывает число номеров, не число гостей."
+venue-106-lux,venue-106,Двухкомнатный люкс,room,,2,5,2 базовых места; до 5 с дополнительными местами,venue-106-op-01,operator_source_found,
+venue-107-six,venue-107,Коттедж до 6 гостей,cottage,,,6,Вместимость отдельного коттеджа по операторской странице,venue-107-op-02,operator_source_found,Не считать общим лимитом базы.
+venue-109-stock,venue-109,Номерной фонд,room,23,,,23 номера по операторскому сайту,venue-109-op-02,operator_source_found,Дополнительно оператор указывает коттедж и два A-frame.
+venue-109-aframe,venue-109,Дома A-frame,a_frame,2,,,Два дома по операторскому сайту,venue-109-op-02,operator_source_found,
+venue-112-home,venue-112,Дом с баней и чаном,house,1,4,4,До 4 гостей по операторской странице,venue-112-op-01,operator_source_found,
+venue-029-deluxe-two,venue-029,Каюта Де Люкс,cabin,,2,2,Двухместная каюта по операторскому сайту,venue-029-op-02,operator_source_found,
+venue-029-standard-two,venue-029,"Стандарт A, двухместная каюта",cabin,,2,2,Двухместная каюта по операторскому сайту,venue-029-op-02,operator_source_found,
+venue-029-standard-three,venue-029,"Стандарт A, трёхместная каюта",cabin,,3,3,Трёхместная каюта по операторскому сайту,venue-029-op-02,operator_source_found,
+venue-029-single,venue-029,"Стандарт, одноместная каюта",cabin,,1,1,Одноместная каюта по операторскому сайту,venue-029-op-02,operator_source_found,
+venue-029-suite-view,venue-029,Люкс с видом на реку,cabin,,2,2,Двухместная каюта по операторскому сайту,venue-029-op-02,operator_source_found,
+venue-029-suite,venue-029,Люкс,cabin,,2,2,Двухместная каюта по операторскому сайту,venue-029-op-02,operator_source_found,
+venue-029-junior-suite,venue-029,Полулюкс,cabin,,2,2,Каюта для пары; детская кроватка доступна по операторскому сайту,venue-029-op-02,operator_source_found,

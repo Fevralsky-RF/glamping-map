@@ -173,3 +173,20 @@ venue-104-amenity-01,venue-104,чан,Сибирский чан,venue-104-op-09,
 venue-104-amenity-02,venue-104,баня,Русская баня на дровах,venue-104-op-09,operator_source_found,Опубликована для части домов; уточнять в карточке конкретного дома.
 venue-009-deerpark,venue-009,досуг,Парк оленей,venue-009-op-2026-12-28,operator_source_found,Операторский сайт.
 venue-009-warm-pool,venue-009,бассейн,Тёплый бассейн с джакузи (летом),venue-009-op-2026-12-28,operator_source_found,Сезонность указана на сайте оператора.
+venue-105-closure-amenity-01,venue-105,река,Река Уста,venue-105-op-01,operator_source_found,Заявлено в операторском источнике.
+venue-105-closure-amenity-02,venue-105,баня,Русская баня и чан,venue-105-op-01,operator_source_found,Заявлено в операторском источнике.
+venue-106-closure-amenity-03,venue-106,река,Волга,venue-106-op-01,operator_source_found,Заявлено в операторском источнике.
+venue-106-closure-amenity-04,venue-106,баня,Банный комплекс,venue-106-op-01,operator_source_found,Заявлено в операторском источнике.
+venue-107-closure-amenity-05,venue-107,река,Волга,venue-107-op-01,operator_source_found,Заявлено в операторском источнике.
+venue-107-closure-amenity-06,venue-107,кемпинг,Кемпинг,venue-107-op-01,operator_source_found,Заявлено в операторском источнике.
+venue-107-closure-amenity-07,venue-107,баня,Баня и чан,venue-107-op-01,operator_source_found,Заявлено в операторском источнике.
+venue-108-closure-amenity-08,venue-108,река,Волга,venue-108-op-01,operator_source_found,Заявлено в операторском источнике.
+venue-109-closure-amenity-09,venue-109,река,Волга,venue-109-op-02,operator_source_found,Заявлено в операторском источнике.
+venue-109-closure-amenity-10,venue-109,баня,Банный комплекс и чан,venue-109-op-02,operator_source_found,Заявлено в операторском источнике.
+venue-110-closure-amenity-11,venue-110,вода,Выход к воде,venue-110-op-01,operator_source_found,Заявлено в операторском источнике.
+venue-111-closure-amenity-12,venue-111,баня,Баня на воде с чаном,venue-111-op-01,operator_source_found,Заявлено в операторском источнике.
+venue-111-closure-amenity-13,venue-111,вода,Размещение у воды,venue-111-op-01,operator_source_found,Заявлено в операторском источнике.
+venue-112-closure-amenity-14,venue-112,баня,Русская паровая баня,venue-112-op-01,operator_source_found,Заявлено в операторском источнике.
+venue-112-closure-amenity-15,venue-112,чан,Банный чан,venue-112-op-01,operator_source_found,Заявлено в операторском источнике.
+venue-113-closure-amenity-16,venue-113,баня,Коттеджи с баней,venue-113-op-01,operator_source_found,Заявлено в операторском источнике.
+venue-113-closure-amenity-17,venue-113,чан,Сибирский чан,venue-113-op-01,operator_source_found,Заявлено в операторском источнике.
