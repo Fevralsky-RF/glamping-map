@@ -21,6 +21,6 @@ for v in venues:
     v['sources']=[s for s in sources if s['venue_id']==v['venue_id']]
     v['fit_assessments']=[a for a in fit if a['venue_id']==v['venue_id']]
     v['has_coordinates']=v['latitude'] is not None and v['longitude'] is not None
-bundle={'meta':{'title':'Глэмпинги, бани на воде и отдых у воды','generated_at':'2026-12-26','project_reference':'43.958965,56.273891','project_reference_status':'approximate public beach point, not plot pin','distance_method':'haversine, direct distance, not road route','counts':{'venues':len(venues),'mapped':sum(v['has_coordinates'] for v in venues),'unlocated':sum(not v['has_coordinates'] for v in venues),'units':len(units),'amenities':len(amenities),'price_observations':len(prices),'sources':len(sources),'fit_assessments':len(fit)}} ,'venues':venues}
+bundle={'meta':{'title':'Глэмпинги, бани на воде и отдых у воды','generated_at':'2026-12-28','project_reference':'43.958965,56.273891','project_reference_status':'approximate public beach point, not plot pin','distance_method':'haversine, direct distance, not road route','counts':{'venues':len(venues),'mapped':sum(v['has_coordinates'] for v in venues),'unlocated':sum(not v['has_coordinates'] for v in venues),'units':len(units),'amenities':len(amenities),'price_observations':len(prices),'sources':len(sources),'fit_assessments':len(fit)}} ,'venues':venues}
 (ROOT/'data'/'market.json').write_text(json.dumps(bundle,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
 print(bundle['meta']['counts'])

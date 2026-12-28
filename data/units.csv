@@ -61,3 +61,15 @@ venue-069-article-unit-01,venue-069,Сафари-палатка 30 м²,safari_t
 venue-070-article-unit-01,venue-070,Дома и тент-хаусы,house_or_tent,,,,Вместимость отдельных категорий не указана в проверенном источнике,glampinginfo-article-016-operator,source_specific,На официальном сайте используется название Grill & Бани и указано расположение в деревне Студенец.
 venue-071-article-unit-01,venue-071,Двухэтажный барнхаус,barnhouse,1,,,Вместимость не опубликована в проверенном источнике,glampinginfo-article-017-article,secondary_unverified,Включён по статье; операторский сайт и координаты не найдены.
 venue-091-barnhouses,venue-091,Барнхаус,barnhouse,23,,10,До 10 гостей в доме; 23 барнхауса,operator-091,operator_source_found,Каждый дом с приватным участком и индивидуальным банным чаном.
+venue-097-tent-s,venue-097,Шатёр S,tent,,2,2,2 спальных места по странице оператора,venue-097-op-01,operator_source_found,Оператор указывает цену от 2 000 ₽; дата и сезон тарифа не опубликованы в результатах страницы.
+venue-097-tent-l,venue-097,Шатёр L,tent,,2,2,2 спальных места по странице оператора,venue-097-op-01,operator_source_found,Оператор указывает цену от 3 000 ₽; дата и сезон тарифа не опубликованы в результатах страницы.
+venue-097-tent-xl,venue-097,Шатёр XL,tent,,3,3,3 спальных места по странице оператора,venue-097-op-01,operator_source_found,Количество шатров XL не опубликовано.
+venue-098-minihouse,venue-098,Двухместный мини-домик,mini_house,,2,2,Двухместное размещение по странице оператора,venue-098-op-02,operator_source_found,Количество домиков не опубликовано.
+venue-101-izby,venue-101,Бревенчатые избы,cabin,3,,,Три больших избы по странице оператора; вместимость не раскрыта,venue-101-op-06,operator_source_found,Отдельно оператор упоминает гостевой дом.
+venue-103-houses,venue-103,Дома-барнхаусы,barnhouse,4,,,Количество домов опубликовано оператором; вместимость не указана в просмотренном блоке,venue-103-op-08,operator_source_found,Не подменять отсутствие вместимости оценкой.
+venue-104-house-rus,venue-104,Дом «Русь»,cabin,,2,2,До 2 гостей на странице оператора,venue-104-op-09,operator_source_found,
+venue-104-house-crazy,venue-104,Дом «Крейзи»,cabin,,5,5,До 5 гостей на странице оператора,venue-104-op-09,operator_source_found,
+venue-104-house-malin,venue-104,Дом «Малиновая Гряда»,cabin,,6,6,До 6 гостей на странице оператора,venue-104-op-09,operator_source_found,
+venue-104-house-big,venue-104,Дом «Большой»,cabin,,8,8,До 8 гостей на странице оператора,venue-104-op-09,operator_source_found,
+venue-104-house-small,venue-104,Дом «Малый»,cabin,,4,4,До 4 гостей на странице оператора,venue-104-op-09,operator_source_found,
+venue-104-house-bali,venue-104,Дом «Бали»,cabin,,6,6,До 6 гостей на странице оператора,venue-104-op-09,operator_source_found,

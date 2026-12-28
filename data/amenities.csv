@@ -157,3 +157,19 @@ venue-094-water,venue-094,река,Река Керженец,operator-094,operat
 venue-094-camp,venue-094,кемпинг,Оборудованная палаточная территория,operator-094,operator_source_found,Палатки размещаются на оборудованной территории.
 venue-095-water,venue-095,озёра,Семь озёр,operator-095,operator_source_found,Операторская страница.
 venue-096-water,venue-096,река,"Волга, первая линия",catalog-096,secondary_unverified,Данные карточки карты/каталога.
+venue-097-amenity-01,venue-097,пляж,Песчаный пляж,venue-097-op-01,operator_source_found,Описан оператором на странице глэмпинга.
+venue-097-amenity-02,venue-097,водоём,Отдых у воды,venue-097-op-01,operator_source_found,Страница оператора содержит описание пляжа.
+venue-098-amenity-03,venue-098,река,Ветлуга и пляж,venue-098-op-02,operator_source_found,Оператор сообщает о спуске к пляжу на реке.
+venue-099-amenity-04,venue-099,река,Ветлуга,venue-099-op-03,operator_source_found,Оператор указывает расположение рядом с рекой.
+venue-099-amenity-05,venue-099,баня,Баня,venue-099-op-03,operator_source_found,Указана в перечне услуг базы.
+venue-100-amenity-06,venue-100,водоём,Берег Горьковского водохранилища,venue-100-op-04,operator_source_found,Оператор указывает близость пляжа и водохранилища.
+venue-101-amenity-07,venue-101,река,Ока,venue-101-op-06,operator_source_found,Оператор заявляет расположение на берегу Оки.
+venue-101-amenity-08,venue-101,баня,Русские бани,venue-101-op-06,operator_source_found,Указаны оператором.
+venue-102-amenity-09,venue-102,баня,Бани,venue-102-op-07,operator_source_found,Услуга описана на операторском сайте.
+venue-102-amenity-10,venue-102,водоём,Сезонный отдых у воды,venue-102-op-07,operator_source_found,Оператор описывает отдых у воды и островной пляж.
+venue-103-amenity-01,venue-103,баня,Баня,venue-103-op-08,operator_source_found,Услуга указана оператором.
+venue-103-amenity-02,venue-103,чан,Горячий чан,venue-103-op-08,operator_source_found,Услуга указана оператором.
+venue-104-amenity-01,venue-104,чан,Сибирский чан,venue-104-op-09,operator_source_found,Оператор заявляет возможность круглогодичного использования.
+venue-104-amenity-02,venue-104,баня,Русская баня на дровах,venue-104-op-09,operator_source_found,Опубликована для части домов; уточнять в карточке конкретного дома.
+venue-009-deerpark,venue-009,досуг,Парк оленей,venue-009-op-2026-12-28,operator_source_found,Операторский сайт.
+venue-009-warm-pool,venue-009,бассейн,Тёплый бассейн с джакузи (летом),venue-009-op-2026-12-28,operator_source_found,Сезонность указана на сайте оператора.
