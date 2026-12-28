@@ -110,3 +110,29 @@ venue-071-article-amenity-01,venue-071,article_or_operator_described,Сауна,
 venue-071-article-amenity-02,venue-071,article_or_operator_described,Чан на пирсе,glampinginfo-article-017-article,secondary_unverified,Включён по статье; операторский сайт и координаты не найдены.
 venue-071-article-amenity-03,venue-071,article_or_operator_described,Рыбалка,glampinginfo-article-017-article,secondary_unverified,Включён по статье; операторский сайт и координаты не найдены.
 venue-071-article-amenity-04,venue-071,article_or_operator_described,SUP,glampinginfo-article-017-article,secondary_unverified,Включён по статье; операторский сайт и координаты не найдены.
+venue-072-water-bath,venue-072,баня на воде,Плавучая баня-корабль,nn-user-list-2026-12-26-varuna,operator_source_found,Формат подтверждается карточкой корабль-баня и отзывами; нуждается в подробностях у оператора.
+venue-072-steam-programs,venue-072,парение,Авторские программы парения,nn-user-list-2026-12-26-varuna,operator_source_found,Каталог оператора содержит платные программы парения.
+venue-072-chan,venue-072,чан,Горячий чан,nn-user-list-2026-12-26-varuna,operator_source_found,Указан в предоставленном описании/каталоге; тариф не заносился.
+venue-073-water-bath,venue-073,баня на воде,Русская баня на воде,nn-user-list-2026-12-26-chistopar,secondary_unverified,"Указано в стороннем каталоге, подтвердить у оператора."
+venue-074-wood-banya,venue-074,баня,Русские бани,nn-user-list-2026-12-26-barin,operator_source_found,Операторский сайт.
+venue-074-chan,venue-074,чан,Горячий кедровый чан,nn-user-list-2026-12-26-barin,operator_source_found,Операторский сайт.
+venue-074-cold-plunge,venue-074,купель,Ледяная/монастырская купель,nn-user-list-2026-12-26-barin,operator_source_found,Оснащение зависит от банного дома.
+venue-075-chan,venue-075,чан,Банный чан,nn-user-list-2026-12-26-bereg,operator_source_found,Тариф зависит от площадки и даты.
+venue-075-banya,venue-075,баня,Баня,nn-user-list-2026-12-26-bereg,operator_source_found,Операторский сайт перечисляет баню в услугах.
+venue-076-banya,venue-076,баня,Русская баня,nn-user-list-2026-12-26-vatome-catalog,secondary_unverified,"Подтверждается каталогом, операторская страница не извлечена."
+venue-077-pools,venue-077,бассейны,Спортивные и акватермальные бассейны,nn-user-list-2026-12-26-thermy,operator_source_found,Официальный сайт.
+venue-077-bath,venue-077,бани и парные,"Бани, сауны, парные и хаммамы",nn-user-list-2026-12-26-thermy,operator_source_found,Официальный сайт.
+venue-078-domes,venue-078,проживание,8 купольных домов,operator-078,operator_source_found,До 4 гостей в каждом.
+venue-078-chan,venue-078,чан,Банный чан,operator-078,operator_source_found,Доступен у части купольных домов.
+venue-078-river,venue-078,локация у воды,Берег Оки,operator-078,operator_source_found,Глэмпинг описан оператором как расположенный на берегу Оки.
+venue-079-chan,venue-079,чан,Уральский банный чан,operator-079,operator_source_found,По сайту включён в стоимость проживания.
+venue-079-banya,venue-079,баня,Русская баня на дровах,operator-079,operator_source_found,По сайту включена в стоимость проживания.
+venue-080-sauna,venue-080,сауна,Сауна,operator-080,operator_source_found,Указана для домиков.
+venue-080-volga,venue-080,вид на воду,Вид на Волгу,operator-080,operator_source_found,"Не утверждать, что объект непосредственно на воде."
+venue-081-sauna,venue-081,сауна,Сауна,operator-081,operator_source_found,Включена в объявленную базовую стоимость.
+venue-081-chan,venue-081,чан,Банный чан,operator-081,operator_source_found,Оплачивается отдельно.
+venue-081-banya,venue-081,баня,Баня на дровах,operator-081,operator_source_found,Оплачивается отдельно.
+venue-082-banya,venue-082,баня,Баня,operator-082,operator_source_found,Операторский сайт.
+venue-082-hot-tub,venue-082,купель,Горячая купель,operator-082,operator_source_found,Операторский сайт.
+venue-082-oka,venue-082,вид на воду,Панорамный вид на Оку,operator-082,operator_source_found,Вид со высокого откоса; не заявлять прямой выход к воде.
+venue-083-bath-candidate,venue-083,баня,Бани по карточке 2ГИС,2gis-083,secondary_unverified,Функция не подтверждена оператором.
